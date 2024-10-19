@@ -53,6 +53,8 @@ or
 Download Bayshore 6R
 [https://github.com/kritbualad/Bayshore_6R_Legacy](https://github.com/kritbualad/Bayshore_6R_Legacy)
 
+**Original Bayshore 6R [https://github.com/shiroikitsu8/Bayshore_6r_legacy](https://github.com/shiroikitsu8/Bayshore_6r_legacy)**
+
 Press the green **Code** button, then press **Download ZIP**.
 
 Clone Bayshore repository into a directory of your choice.
