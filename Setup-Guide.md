@@ -46,13 +46,17 @@ Download Bayshore 6R
 Press the green **Code** button, then press **Download ZIP**.
 
 Clone Bayshore repository into a directory of your choice.
+
 Afterwards, copy `config.example.json` to `config.json`, and open it in your favorite text editor.
+
 Change its contents to match your environment.
 
 ### Example:
 
 shopName/shopNickname : Your server name
+
 serverIp : IPv4 Address check `CMD` > `ipconfig`
+
 newCardsBanned : Default `0`
 
 ### Additional
@@ -62,6 +66,8 @@ Terminal Scratch
 If you want to use Terminal Scratch continuously, find scratchEnabled and set the number 2.
 
 "scratchEnabled": `1` to `2`
+
+Then **Save**
 
 Open `CMD` on folder Bayshore
 Then, run `yarn install` to install the necessary dependencies, and then `yarn build_protos` to compile the game's networking definitions.
@@ -73,3 +79,44 @@ Then, run `yarn install` to install the necessary dependencies, and then `yarn b
 [Download Mirror bngrw.dll](https://pixeldrain.com/u/VSzijKEo)
 
 Place the **bngrw.dll** file in the WMMT6/6R game folder.
+
+### Step 4: PostgreSQL
+
+Install **PostgreSQL** Press **Next** Will force you to enter a **password**. and press **Install** until complete.
+
+Open **pgAdmin 4** Enter the password you installed. press **OK**
+
+Open the Bayshore folder.
+then copy `.env.example` to `.env` open with Notepad
+
+Open **pgAdmin 4** go to **Servers** > Right Click **PostgreSQL** > **Properties** > **Connection**
+
+### Example:
+
+POSTGRES_URL=postgresql://user:password@your-host:5432/database
+
+ALLNET_PORT=80
+
+`user` to `postgres`
+
+`password` to `Enter the password you installed`
+
+`your-host` to `localhost`
+
+`database` to `DataBase Name WMMT`
+
+ALLNET_PORT= `20080` to `80`
+
+Then **Save**
+
+### Step 5: Open Server Bayshore
+
+Open `CMD` on folder **Bayshore**
+
+Then run
+
+**yarn prisma generate**
+
+and
+
+**yarn prisma migrate deploy**
