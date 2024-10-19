@@ -59,4 +59,12 @@ If you want to use Terminal Scratch continuously, find scratchEnabled and set th
 
 "scratchEnabled": `1` to `2`
 
+Open `CMD` on folder Bayshore
+Then, run `yarn install` to install the necessary dependencies, and then `yarn build_protos` to compile the game's networking definitions.
 
+### Step 3: Install OpenBanapass bngrw.dll
+
+[Download bngrw.dll](https://mega.nz/file/0fRmgJDB#vkwQQD54vtZHcsSfjh5EsLpMjuwPgprTDJCTHvRc5M0)
+[Download Mirror bngrw.dll](https://pixeldrain.com/u/VSzijKEo)
+
+Place the **bngrw.dll** file in the WMMT6/6R game folder.
