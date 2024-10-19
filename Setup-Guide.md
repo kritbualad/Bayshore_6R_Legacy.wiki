@@ -1,5 +1,7 @@
 ### How to Setup Bayshore Server on your Own Computer for WMMT6/6R (New Update)
 
+***
+
 ### Requirements
 
 Download
@@ -10,15 +12,21 @@ Download
 
 [PostgreSQL](https://www.postgresql.org/)
 
+***
+
 ### Step -1: Back up your Wangan Midnight Maximum Tune 6/6R folder
 
 Do this in case things go wrong.
+
+***
 
 ### Step 0: Setting up development tools
 
 ### Node.js
 
 Download and install **Node.js** once installed. Open a command prompt and type the command `npm i -g yarn` to install the Yarn package manager.
+
+***
 
 ### Step 1: Download TeknoParrot + MaxiTerminal
 [Download Maxi6 Own Server](https://mega.nz/file/4OJwmCQD#oKOjZcm-3OtMcmK55w_aaPvjnCaInMyehG4qwbgXHrw)
@@ -32,6 +40,8 @@ or
 [Download Mirror Maxi6R Own Server](https://pixeldrain.com/u/o4akpdMb)
 
 Then extract the file
+
+***
 
 ### Step 2: Setting Bayshore itself
 
@@ -72,6 +82,8 @@ Then **Save**
 Open `CMD` on folder Bayshore
 Then, run `yarn install` to install the necessary dependencies, and then `yarn build_protos` to compile the game's networking definitions.
 
+***
+
 ### Step 3: Install OpenBanapass bngrw.dll
 
 [Download bngrw.dll](https://mega.nz/file/0fRmgJDB#vkwQQD54vtZHcsSfjh5EsLpMjuwPgprTDJCTHvRc5M0)
@@ -79,6 +91,8 @@ Then, run `yarn install` to install the necessary dependencies, and then `yarn b
 [Download Mirror bngrw.dll](https://pixeldrain.com/u/VSzijKEo)
 
 Place the **bngrw.dll** file in the WMMT6/6R game folder.
+
+***
 
 ### Step 4: PostgreSQL
 
@@ -109,6 +123,8 @@ ALLNET_PORT= `20080` to `80`
 
 Then **Save**
 
+***
+
 ### Step 5: Open Server Bayshore
 
 Open `CMD` on folder **Bayshore**
@@ -123,6 +139,8 @@ and
 
 Finally, then type `yarn dev` where you open **CMD** in the **Bayshore** folder.
 
+***
+
 ### Step 6: MaxiTerminal
 
 Open the folder **MaxiTerminal** > **config.json** and find **server_uri**
@@ -134,6 +152,8 @@ Open the folder **MaxiTerminal** > **config.json** and find **server_uri**
 "server_uri": "https://`192.168.X.X`:9002",
 
 Then **Save**
+
+***
 
 ### Step 7: Open TeknoParrot
 
@@ -153,6 +173,8 @@ General - NetworkAdapterIP : `Your ip check CMD`
 
 Others can be setting manually.
 
+***
+
 ### Step 8: Launch Game Bayshore Servers
 
 **Bayshore**
@@ -163,11 +185,15 @@ Go to the **Bayshore** folder, then open **CMD** and type the command
 TeknoParrot
 Press **LAUNCH GAME**
 
+***
+
 ### Enjoy!!!
 
 Thank you Discord Project Asakura and Wangan Emulation for the Community suggestions.
 
 **If there is any mistake, I apologize here.**
+
+***
 
 ### Patches
 
