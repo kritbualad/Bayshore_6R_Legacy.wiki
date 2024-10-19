@@ -22,9 +22,13 @@ Download and install **Node.js** once installed. Open a command prompt and type 
 
 ### Step 1: Download TeknoParrot + MaxiTerminal
 [Download Maxi6 Own Server](https://mega.nz/file/4OJwmCQD#oKOjZcm-3OtMcmK55w_aaPvjnCaInMyehG4qwbgXHrw)
+
 [Download Mirror Maxi6 Own Server](https://pixeldrain.com/u/fhTN4eWM)
+
 or
+
 [Download Maxi6R Own Server](https://mega.nz/file/VDhhnaLa#m1o8OvhaQXLd68lNunxPk77GtfhbNT3jyXy26l9_b3o)
+
 [Download Mirror Maxi6R Own Server](https://pixeldrain.com/u/o4akpdMb)
 
 Then extract the file
@@ -65,6 +69,7 @@ Then, run `yarn install` to install the necessary dependencies, and then `yarn b
 ### Step 3: Install OpenBanapass bngrw.dll
 
 [Download bngrw.dll](https://mega.nz/file/0fRmgJDB#vkwQQD54vtZHcsSfjh5EsLpMjuwPgprTDJCTHvRc5M0)
+
 [Download Mirror bngrw.dll](https://pixeldrain.com/u/VSzijKEo)
 
 Place the **bngrw.dll** file in the WMMT6/6R game folder.
