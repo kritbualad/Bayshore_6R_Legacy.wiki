@@ -120,3 +120,80 @@ Then run
 and
 
 **yarn prisma migrate deploy**
+
+Finally, then type `yarn dev` where you open **CMD** in the **Bayshore** folder.
+
+### Step 6: MaxiTerminal
+
+Open the folder **MaxiTerminal** > **config.json** and find **server_uri**
+
+"server_uri": "https://`SERVER_IP_BAYSHORE`:9002",
+
+### Example:
+
+"server_uri": "https://`192.168.X.X`:9002",
+
+Then **Save**
+
+### Step 7: Open TeknoParrot
+
+Open **TeknoParrot.exe** with **Run as Administrator**
+
+Let's add the WMMT6/6R game first.
+
+Go to **GAME SETTINGS**
+
+Example:
+
+Network - ServerIP : The server IP you open server Located in the folder **Bayshore** > **config.json**.
+
+Network - Port : `80`
+
+General - NetworkAdapterIP : `Your ip check CMD`
+
+Others can be setting manually.
+
+### Step 8: Launch Game Bayshore Servers
+
+**Bayshore**
+
+Go to the **Bayshore** folder, then open **CMD** and type the command
+`yarn dev`. (If you don't open CMD, you can also press **start.bat** in **Bayshore** folder.)
+
+TeknoParrot
+Press **LAUNCH GAME**
+
+### Enjoy!!!
+
+Thank you Discord Project Asakura and Wangan Emulation for the Community suggestions.
+
+**If there is any mistake, I apologize here.**
+
+### Patches
+
+WMMT6 2018
+
+[ZenichiConfig WMMT6](https://mega.nz/file/ZDwGlBCY#G-1piLcPDJoc_YYIbwQnd1VJrqBp7q_gcxMBP5UKpJg)
+
+OCM game crash fix
+
+[English Patch WMMT6](https://drive.google.com/file/d/1w-HLIUrbgcPcvCxCIWo1rV5ZZ5mzSR64/view)
+
+Credit: Tattoohanz for people make English Patch
+
+***
+
+WMMT6R 2020
+
+[ZenichiConfig WMMT6R](https://mega.nz/file/0T5hgSTR#SZjTKteLMm7yhIjDXlzDPE8-uH9YiyNOmgBlYqScruY)
+
+OCM game crash fix
+
+[Crash Fix](https://mega.nz/file/Rf4ESRIa#Egp1POv-maTVdMgzUTRZG97V_CXLcBNzm8ETFbWv-IU)
+
+Fix the game crashed for viewing car km accumulation
+ (Very Necessary)
+
+[English Patch WMMT6R](https://mega.nz/file/8XoWFSCL#-Bo-1ruor5b1JkZLoEOHvyOEkGCMmen_P3f0rKv8km4)
+
+Credit: Tattoohanz for people make English Patch
